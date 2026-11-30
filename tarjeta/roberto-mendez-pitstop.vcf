@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Méndez;Roberto;;;
+FN:Roberto Méndez
+ORG:Pit Stop
+TITLE:Mecánico a domicilio
+TEL;TYPE=CELL,VOICE:+17874546513
+URL:https://robert30z.github.io/pitstop-web/tarjeta/
+NOTE:Mecánico a domicilio en Bayamón y área metro.
+ADR;TYPE=WORK:;;;Bayamón;PR;;Puerto Rico
+END:VCARD
